@@ -1,4 +1,4 @@
-const API_URL = 'https://SEU-BACKEND.vercel.app/api/tarefas';
+const API_URL = 'https://tarefas-beckend.vercel.app/api/tarefas';
 
 const form = document.getElementById('form');
 const titulo = document.getElementById('titulo');
