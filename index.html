@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Lista de Tarefas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main>
+        <h1>Lista de Tarefas</h1>
+
+        <form id="form">
+            <input id="titulo" placeholder="Título da tarefa" required>
+            <textarea id="descricao" placeholder="Descrição (opcional)" rows="3"></textarea>
+            <div class="acoes">
+                <button type="submit" id="btnSalvar">Adicionar</button>
+                <button type="button" id="btnCancelar" class="sec" hidden>Cancelar</button>
+            </div>
+        </form>
+
+        <p id="msg"></p>
+        <ul id="lista"></ul>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
